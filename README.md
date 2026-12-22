@@ -12,7 +12,8 @@ Biblioteca pessoal para organizar livros, filmes, séries, jogos e animes.
 - Campos de autor/direção/estúdio, gênero e anotações.
 - Datas de início e conclusão.
 - Progresso contextual: páginas para livros, episódios para séries/animes e porcentagem para filmes/jogos.
-- Meta anual de leitura e estatísticas da coleção.
+- Meta anual de leitura, estatísticas da coleção e gráfico de conclusões dos últimos seis meses.
+- Sete conquistas desbloqueadas conforme a atividade na biblioteca.
 - Exportação e restauração de backup JSON.
 - Layout responsivo para Android e notebook.
 - PWA com instalação e cache offline.
