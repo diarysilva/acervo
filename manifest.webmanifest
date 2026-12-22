@@ -1,18 +1,11 @@
 {
   "name": "Acervo",
   "short_name": "Acervo",
-  "description": "Sua biblioteca pessoal",
+  "description": "Sua coleção de livros, filmes, séries, jogos e animes.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#19171e",
-  "theme_color": "#19171e",
-  "icons": [
-    {
-      "src": "./icons/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
+  "background_color": "#faf9f4",
+  "theme_color": "#faf9f4",
+  "icons": [{"src":"./icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }
