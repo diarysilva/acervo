@@ -2,27 +2,30 @@
 
 Biblioteca pessoal para organizar livros, filmes, séries, jogos e animes.
 
-## Recursos já implementados
-- Cinco estantes com filtro por categoria.
+## Recursos implementados
+- Cinco estantes com identidade visual própria e filtros por categoria.
 - Cadastro, edição e exclusão de itens.
 - Status: quero ver/ler, em andamento, concluído e pausado.
-- Progresso numérico, ano, capa por URL e anotações.
-- Avaliação de 0 a 5 com incrementos de meia estrela.
-- Meta anual de leitura e estatísticas.
+- Avaliação de 0 a 5 estrelas em intervalos de meia estrela.
+- Favoritos e filtro para visualizar apenas os favoritos.
+- Ordenação por atualização, título, avaliação e ano.
+- Campos de autor/direção/estúdio, gênero e anotações.
+- Datas de início e conclusão.
+- Progresso contextual: páginas para livros, episódios para séries/animes e porcentagem para filmes/jogos.
+- Meta anual de leitura e estatísticas da coleção.
 - Exportação e restauração de backup JSON.
 - Layout responsivo para Android e notebook.
-- Estrutura inicial de PWA e cache offline.
+- PWA com instalação e cache offline.
 
-## O que ainda será desenvolvido
-Esta versão salva os registros no armazenamento local do navegador. Sincronização entre dispositivos, autenticação e integração automática com catálogos ainda não foram implementadas.
+## Limitações que ainda precisam de configuração
+Os registros ainda ficam salvos no armazenamento local do navegador. Isso significa que Android e notebook ainda não compartilham automaticamente a mesma biblioteca. Login, banco de dados em nuvem e sincronização serão implementados numa etapa própria, com configuração de um projeto Supabase. Integrações de catálogos e busca automática de capas também ainda não estão ligadas.
 
 ## Publicação
 O workflow em `.github/workflows/deploy.yml` publica o site no GitHub Pages após atualizações na branch `main`.
 
 No GitHub, abra **Settings → Pages** e selecione **Build and deployment → Source: GitHub Actions**.
 
-Depois da publicação, o endereço esperado é:
-https://diarysilva.github.io/acervo/
+Endereço esperado: https://diarysilva.github.io/acervo/
 
 ## Desenvolvimento
 O aplicativo é uma página web estática. O service worker é registrado apenas em contexto HTTP/HTTPS.
